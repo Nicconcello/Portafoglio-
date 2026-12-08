@@ -1,0 +1,2 @@
+python portafoglio.py
+pause
