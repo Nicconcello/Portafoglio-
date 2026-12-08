@@ -6,7 +6,7 @@ Nato per risolvere un'esigenza reale di tracciamento finanziario, il progetto è
 
 ## Anteprima
 
-![Anteprima Grafici Portafoglio](screenshot.png)
+![Anteprima Grafici Portafoglio](Grafico_portafoglio.png)
 
 ## Scelte Tecniche e Architettura
 
